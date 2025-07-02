@@ -1,9 +1,8 @@
-# AOP 기능 설명
-```
-## 🎯 주요 Aspect
-- `@Around` 어노테이션을 통해 메서드 실행 전/후 로깅
-- 실행 시간 측정
-
-## 🔧 포인트컷 대상
-@Pointcut("execution(* com.example..controller..*(..))")
-```
+<h1><a href="https://github.com/yeojinhub/sistSpringBootAOP/wiki">Home</a></h1>
+<h1>프로젝트 소개</h1>
+  <ul>
+    <li>🎯 목표</li>
+    <li>🛠 기술 스택</li>
+    <li>📁 주요 기능</li>
+  </ul>
+<h1></h1>
