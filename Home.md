@@ -44,13 +44,3 @@ com.example.aop
 ├── service # 비즈니스 로직
 └── util # 공통 유틸
 ```
-
-# AOP 기능 설명
-```
-## 🎯 주요 Aspect
-- `@Around` 어노테이션을 통해 메서드 실행 전/후 로깅
-- 실행 시간 측정
-
-## 🔧 포인트컷 대상
-@Pointcut("execution(* com.example..controller..*(..))")
-```
